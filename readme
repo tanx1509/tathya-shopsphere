@@ -1,6 +1,4 @@
-Use this as `README.md`. It is based on your notebook and presentation: :codex-file-citation{path="/Users/tanishqsethi04/Downloads/Tathya_TanishqSethi.ipynb" purpose="source"} :codex-file-citation{path="/Users/tanishqsethi04/Downloads/TanishqSethi_ChallengeA_Tathya.pdf" purpose="source"}
-
-```markdown
+```
 # Tathya 4.0 | ShopSphere Customer Experience Analytics
 
 A leakage-safe machine learning and decision framework for identifying customers at higher risk of dissatisfaction due to delivery friction, and translating the analysis into a controlled operational intervention.
