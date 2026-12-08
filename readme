@@ -1,4 +1,4 @@
-```
+
 # Tathya 4.0 | ShopSphere Customer Experience Analytics
 
 A leakage-safe machine learning and decision framework for identifying customers at higher risk of dissatisfaction due to delivery friction, and translating the analysis into a controlled operational intervention.
@@ -201,4 +201,3 @@ Before production deployment, the workflow would require:
 - A controlled pilot to measure causal impact
 
 The central lesson from the project was that a useful ML system is not defined only by its predictive score. It must also identify a meaningful opportunity, expose its limitations, and support a decision that can be measured in the real world.
-```
